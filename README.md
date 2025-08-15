@@ -1,2 +1,2 @@
 # Screenshare
-Simple powershell scripts that detects if someone cheating or not. 
+Simple tools and powershell scripts that detects if someone cheating or not. 
